@@ -1,4 +1,4 @@
-=Style Guide=
+#Style Guide
 
 The following are the currently enforced style rules:
 
