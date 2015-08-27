@@ -1,3 +1,3 @@
-=Pages=
+#Pages
 
 - [Style Guide](Style Guide)
